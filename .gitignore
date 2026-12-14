@@ -7,3 +7,4 @@ __pycache__/
 .DS_Store
 /ЛР3/reports/
 /ЛР5/results/
+/.vscode/local.env

@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "python-envs.workspaceSearchPaths": [
+    ".venv",
+    "*/.venv",
+    "ЛР5/.venv"
+  ],
+  "python.envFile": "${workspaceFolder}/.vscode/local.env"
+}
