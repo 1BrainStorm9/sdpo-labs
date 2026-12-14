@@ -1,5 +1,5 @@
 {
-  "python.defaultInterpreterPath": "${workspaceFolder}/.venv",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
   "jupyter.notebookFileRoot": "${fileDirname}",
   "python-envs.workspaceSearchPaths": [
     ".venv",

@@ -6,6 +6,7 @@
       "type": "debugpy",
       "request": "launch",
       "program": "${file}",
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
       "cwd": "${fileDirname}",
       "console": "integratedTerminal"
     }
