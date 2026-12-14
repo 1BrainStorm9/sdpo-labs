@@ -1,0 +1,120 @@
+{"order_id": 1, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 102", "weight_kg": 15.7, "delivery_cost": 440.45, "status": "оформлен"}
+{"order_id": 2, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Ленина, 116", "weight_kg": 21.1, "delivery_cost": 540.35, "status": "в пути"}
+{"order_id": 3, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 49", "weight_kg": 3.1, "delivery_cost": 207.35, "status": "оформлен"}
+{"order_id": 4, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Мира, 53", "weight_kg": 14.5, "delivery_cost": 418.25, "status": "доставлен"}
+{"order_id": 5, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 98", "weight_kg": 4.8, "delivery_cost": 238.8, "status": "оформлен"}
+{"order_id": 6, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 17", "weight_kg": 3.7, "delivery_cost": 218.45, "status": "в пути"}
+{"order_id": 7, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Мира, 100", "weight_kg": 0.3, "delivery_cost": 155.55, "status": "в пути"}
+{"order_id": 8, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Мира, 38", "weight_kg": 24.0, "delivery_cost": 594.0, "status": "доставлен"}
+{"order_id": 9, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 24", "weight_kg": 24.0, "delivery_cost": 594.0, "status": "в пути"}
+{"order_id": 10, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Советская, 3", "weight_kg": 24.2, "delivery_cost": 597.7, "status": "доставлен"}
+{"order_id": 11, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 9", "weight_kg": 10.5, "delivery_cost": 344.25, "status": "доставлен"}
+{"order_id": 12, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 1", "weight_kg": 7.7, "delivery_cost": 292.45, "status": "доставлен"}
+{"order_id": 13, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Советская, 62", "weight_kg": 1.9, "delivery_cost": 185.15, "status": "доставлен"}
+{"order_id": 14, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 8", "weight_kg": 4.9, "delivery_cost": 240.65, "status": "доставлен"}
+{"order_id": 15, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Советская, 109", "weight_kg": 24.4, "delivery_cost": 601.4, "status": "отменён"}
+{"order_id": 16, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Советская, 49", "weight_kg": 0.7, "delivery_cost": 162.95, "status": "оформлен"}
+{"order_id": 17, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Мира, 80", "weight_kg": 11.5, "delivery_cost": 362.75, "status": "в пути"}
+{"order_id": 18, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Лермонтова, 45", "weight_kg": 3.2, "delivery_cost": 209.2, "status": "доставлен"}
+{"order_id": 19, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 14", "weight_kg": 22.3, "delivery_cost": 562.55, "status": "доставлен"}
+{"order_id": 20, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 12", "weight_kg": 21.5, "delivery_cost": 547.75, "status": "в пути"}
+{"order_id": 21, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Советская, 118", "weight_kg": 8.7, "delivery_cost": 310.95, "status": "в пути"}
+{"order_id": 22, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Корсунова, 12", "weight_kg": 8.7, "delivery_cost": 310.95, "status": "доставлен"}
+{"order_id": 23, "client_name": "Олег Иванов", "address": "Великий Новгород, пр. Мира, 103", "weight_kg": 17.2, "delivery_cost": 468.2, "status": "оформлен"}
+{"order_id": 24, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 62", "weight_kg": 15.8, "delivery_cost": 442.3, "status": "в пути"}
+{"order_id": 25, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Корсунова, 69", "weight_kg": 18.1, "delivery_cost": 484.85, "status": "отменён"}
+{"order_id": 26, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Корсунова, 45", "weight_kg": 1.1, "delivery_cost": 170.35, "status": "доставлен"}
+{"order_id": 27, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 8", "weight_kg": 11.6, "delivery_cost": 364.6, "status": "оформлен"}
+{"order_id": 28, "client_name": "Олег Иванов", "address": "Великий Новгород, пр. Мира, 17", "weight_kg": 20.1, "delivery_cost": 521.85, "status": "в пути"}
+{"order_id": 29, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Ленина, 22", "weight_kg": 15.9, "delivery_cost": 444.15, "status": "отменён"}
+{"order_id": 30, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 38", "weight_kg": 9.5, "delivery_cost": 325.75, "status": "в пути"}
+{"order_id": 31, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 67", "weight_kg": 11.5, "delivery_cost": 362.75, "status": "отменён"}
+{"order_id": 32, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 62", "weight_kg": 24.0, "delivery_cost": 594.0, "status": "доставлен"}
+{"order_id": 33, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 15", "weight_kg": 7.5, "delivery_cost": 288.75, "status": "отменён"}
+{"order_id": 34, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 81", "weight_kg": 20.6, "delivery_cost": 531.1, "status": "отменён"}
+{"order_id": 35, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Ленина, 63", "weight_kg": 21.7, "delivery_cost": 551.45, "status": "доставлен"}
+{"order_id": 36, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 47", "weight_kg": 13.0, "delivery_cost": 390.5, "status": "оформлен"}
+{"order_id": 37, "client_name": "Олег Иванов", "address": "Великий Новгород, пр. Корсунова, 85", "weight_kg": 19.7, "delivery_cost": 514.45, "status": "оформлен"}
+{"order_id": 38, "client_name": "Олег Иванов", "address": "Великий Новгород, пр. Корсунова, 91", "weight_kg": 19.1, "delivery_cost": 503.35, "status": "доставлен"}
+{"order_id": 39, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Советская, 44", "weight_kg": 20.9, "delivery_cost": 536.65, "status": "в пути"}
+{"order_id": 40, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 71", "weight_kg": 14.6, "delivery_cost": 420.1, "status": "доставлен"}
+{"order_id": 41, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 37", "weight_kg": 8.3, "delivery_cost": 303.55, "status": "доставлен"}
+{"order_id": 42, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 95", "weight_kg": 8.9, "delivery_cost": 314.65, "status": "отменён"}
+{"order_id": 43, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Лермонтова, 47", "weight_kg": 8.9, "delivery_cost": 314.65, "status": "доставлен"}
+{"order_id": 44, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 26", "weight_kg": 13.1, "delivery_cost": 392.35, "status": "доставлен"}
+{"order_id": 45, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Советская, 89", "weight_kg": 23.5, "delivery_cost": 584.75, "status": "оформлен"}
+{"order_id": 46, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Лермонтова, 22", "weight_kg": 18.1, "delivery_cost": 484.85, "status": "отменён"}
+{"order_id": 47, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Советская, 93", "weight_kg": 7.8, "delivery_cost": 294.3, "status": "оформлен"}
+{"order_id": 48, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 80", "weight_kg": 5.1, "delivery_cost": 244.35, "status": "в пути"}
+{"order_id": 49, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Мира, 81", "weight_kg": 5.7, "delivery_cost": 255.45, "status": "оформлен"}
+{"order_id": 50, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Мира, 7", "weight_kg": 24.7, "delivery_cost": 606.95, "status": "в пути"}
+{"order_id": 51, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Лермонтова, 25", "weight_kg": 3.0, "delivery_cost": 205.5, "status": "оформлен"}
+{"order_id": 52, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 85", "weight_kg": 10.6, "delivery_cost": 346.1, "status": "оформлен"}
+{"order_id": 53, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 1", "weight_kg": 14.9, "delivery_cost": 425.65, "status": "доставлен"}
+{"order_id": 54, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 111", "weight_kg": 10.3, "delivery_cost": 340.55, "status": "оформлен"}
+{"order_id": 55, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Советская, 5", "weight_kg": 17.3, "delivery_cost": 470.05, "status": "доставлен"}
+{"order_id": 56, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 44", "weight_kg": 2.6, "delivery_cost": 198.1, "status": "доставлен"}
+{"order_id": 57, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Лермонтова, 53", "weight_kg": 24.0, "delivery_cost": 594.0, "status": "доставлен"}
+{"order_id": 58, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Корсунова, 49", "weight_kg": 11.8, "delivery_cost": 368.3, "status": "отменён"}
+{"order_id": 59, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Корсунова, 12", "weight_kg": 23.9, "delivery_cost": 592.15, "status": "доставлен"}
+{"order_id": 60, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Ленина, 49", "weight_kg": 20.6, "delivery_cost": 531.1, "status": "оформлен"}
+{"order_id": 61, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 19", "weight_kg": 8.4, "delivery_cost": 305.4, "status": "доставлен"}
+{"order_id": 62, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 55", "weight_kg": 15.8, "delivery_cost": 442.3, "status": "отменён"}
+{"order_id": 63, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Советская, 62", "weight_kg": 24.4, "delivery_cost": 601.4, "status": "отменён"}
+{"order_id": 64, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Корсунова, 77", "weight_kg": 9.8, "delivery_cost": 331.3, "status": "доставлен"}
+{"order_id": 65, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 33", "weight_kg": 18.6, "delivery_cost": 494.1, "status": "отменён"}
+{"order_id": 66, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Лермонтова, 119", "weight_kg": 0.8, "delivery_cost": 164.8, "status": "доставлен"}
+{"order_id": 67, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Ленина, 85", "weight_kg": 3.8, "delivery_cost": 220.3, "status": "отменён"}
+{"order_id": 68, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Мира, 106", "weight_kg": 6.4, "delivery_cost": 268.4, "status": "отменён"}
+{"order_id": 69, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 36", "weight_kg": 0.6, "delivery_cost": 161.1, "status": "в пути"}
+{"order_id": 70, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Мира, 63", "weight_kg": 23.4, "delivery_cost": 582.9, "status": "доставлен"}
+{"order_id": 71, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 38", "weight_kg": 21.1, "delivery_cost": 540.35, "status": "отменён"}
+{"order_id": 72, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Корсунова, 83", "weight_kg": 15.3, "delivery_cost": 433.05, "status": "оформлен"}
+{"order_id": 73, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 37", "weight_kg": 0.7, "delivery_cost": 162.95, "status": "доставлен"}
+{"order_id": 74, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Корсунова, 4", "weight_kg": 15.5, "delivery_cost": 436.75, "status": "отменён"}
+{"order_id": 75, "client_name": "Елена Попова", "address": "Великий Новгород, пр. Корсунова, 17", "weight_kg": 8.9, "delivery_cost": 314.65, "status": "оформлен"}
+{"order_id": 76, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 88", "weight_kg": 0.4, "delivery_cost": 157.4, "status": "оформлен"}
+{"order_id": 77, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 2", "weight_kg": 22.2, "delivery_cost": 560.7, "status": "отменён"}
+{"order_id": 78, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Корсунова, 74", "weight_kg": 19.5, "delivery_cost": 510.75, "status": "отменён"}
+{"order_id": 79, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Лермонтова, 51", "weight_kg": 21.5, "delivery_cost": 547.75, "status": "в пути"}
+{"order_id": 80, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Ленина, 39", "weight_kg": 22.5, "delivery_cost": 566.25, "status": "оформлен"}
+{"order_id": 81, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Корсунова, 37", "weight_kg": 17.5, "delivery_cost": 473.75, "status": "отменён"}
+{"order_id": 82, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Мира, 62", "weight_kg": 22.8, "delivery_cost": 571.8, "status": "отменён"}
+{"order_id": 83, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 55", "weight_kg": 24.3, "delivery_cost": 599.55, "status": "оформлен"}
+{"order_id": 84, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 105", "weight_kg": 2.0, "delivery_cost": 187.0, "status": "оформлен"}
+{"order_id": 85, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Ленина, 43", "weight_kg": 19.9, "delivery_cost": 518.15, "status": "отменён"}
+{"order_id": 86, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Лермонтова, 7", "weight_kg": 24.5, "delivery_cost": 603.25, "status": "оформлен"}
+{"order_id": 87, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Корсунова, 83", "weight_kg": 21.1, "delivery_cost": 540.35, "status": "оформлен"}
+{"order_id": 88, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 91", "weight_kg": 17.9, "delivery_cost": 481.15, "status": "отменён"}
+{"order_id": 89, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 53", "weight_kg": 4.0, "delivery_cost": 224.0, "status": "в пути"}
+{"order_id": 90, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Ленина, 72", "weight_kg": 2.0, "delivery_cost": 187.0, "status": "оформлен"}
+{"order_id": 91, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Ленина, 36", "weight_kg": 16.6, "delivery_cost": 457.1, "status": "оформлен"}
+{"order_id": 92, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 113", "weight_kg": 14.4, "delivery_cost": 416.4, "status": "в пути"}
+{"order_id": 93, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Советская, 88", "weight_kg": 0.5, "delivery_cost": 159.25, "status": "отменён"}
+{"order_id": 94, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 118", "weight_kg": 12.4, "delivery_cost": 379.4, "status": "оформлен"}
+{"order_id": 95, "client_name": "Олег Иванов", "address": "Великий Новгород, пр. Мира, 73", "weight_kg": 3.7, "delivery_cost": 218.45, "status": "доставлен"}
+{"order_id": 96, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Корсунова, 80", "weight_kg": 22.8, "delivery_cost": 571.8, "status": "в пути"}
+{"order_id": 97, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 33", "weight_kg": 6.8, "delivery_cost": 275.8, "status": "доставлен"}
+{"order_id": 98, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Мира, 111", "weight_kg": 13.1, "delivery_cost": 392.35, "status": "доставлен"}
+{"order_id": 99, "client_name": "Мария Кузнецова", "address": "Великий Новгород, пр. Мира, 17", "weight_kg": 11.5, "delivery_cost": 362.75, "status": "оформлен"}
+{"order_id": 100, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Корсунова, 86", "weight_kg": 16.5, "delivery_cost": 455.25, "status": "оформлен"}
+{"order_id": 101, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Корсунова, 77", "weight_kg": 2.6, "delivery_cost": 198.1, "status": "отменён"}
+{"order_id": 102, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Лермонтова, 42", "weight_kg": 6.2, "delivery_cost": 264.7, "status": "оформлен"}
+{"order_id": 103, "client_name": "Иван Петров", "address": "Великий Новгород, пр. Корсунова, 93", "weight_kg": 20.0, "delivery_cost": 520.0, "status": "отменён"}
+{"order_id": 104, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Лермонтова, 88", "weight_kg": 1.6, "delivery_cost": 179.6, "status": "в пути"}
+{"order_id": 105, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 106", "weight_kg": 18.8, "delivery_cost": 497.8, "status": "в пути"}
+{"order_id": 106, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 46", "weight_kg": 3.8, "delivery_cost": 220.3, "status": "в пути"}
+{"order_id": 107, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Советская, 102", "weight_kg": 7.5, "delivery_cost": 288.75, "status": "отменён"}
+{"order_id": 108, "client_name": "Елена Попова", "address": "Великий Новгород, ул. Советская, 83", "weight_kg": 9.6, "delivery_cost": 327.6, "status": "доставлен"}
+{"order_id": 109, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Советская, 67", "weight_kg": 20.2, "delivery_cost": 523.7, "status": "оформлен"}
+{"order_id": 110, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, пр. Мира, 95", "weight_kg": 14.9, "delivery_cost": 425.65, "status": "в пути"}
+{"order_id": 111, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Ленина, 5", "weight_kg": 10.1, "delivery_cost": 336.85, "status": "в пути"}
+{"order_id": 112, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Лермонтова, 114", "weight_kg": 5.3, "delivery_cost": 248.05, "status": "отменён"}
+{"order_id": 113, "client_name": "Олег Иванов", "address": "Великий Новгород, ул. Ленина, 55", "weight_kg": 16.6, "delivery_cost": 457.1, "status": "отменён"}
+{"order_id": 114, "client_name": "Дмитрий Орлов", "address": "Великий Новгород, ул. Лермонтова, 42", "weight_kg": 7.7, "delivery_cost": 292.45, "status": "отменён"}
+{"order_id": 115, "client_name": "Анна Смирнова", "address": "Великий Новгород, пр. Мира, 84", "weight_kg": 11.7, "delivery_cost": 366.45, "status": "в пути"}
+{"order_id": 116, "client_name": "Мария Кузнецова", "address": "Великий Новгород, ул. Лермонтова, 20", "weight_kg": 2.1, "delivery_cost": 188.85, "status": "доставлен"}
+{"order_id": 117, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Советская, 87", "weight_kg": 3.0, "delivery_cost": 205.5, "status": "в пути"}
+{"order_id": 118, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Советская, 119", "weight_kg": 1.1, "delivery_cost": 170.35, "status": "доставлен"}
+{"order_id": 119, "client_name": "Иван Петров", "address": "Великий Новгород, ул. Ленина, 87", "weight_kg": 8.1, "delivery_cost": 299.85, "status": "отменён"}
+{"order_id": 120, "client_name": "Анна Смирнова", "address": "Великий Новгород, ул. Ленина, 101", "weight_kg": 12.0, "delivery_cost": 372.0, "status": "доставлен"}

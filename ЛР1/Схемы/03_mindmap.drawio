@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="page-1" name="Интеллект-карта CancerDetector">
+    <mxGraphModel page="1" pageWidth="1800" pageHeight="1040" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="CancerDetector · интеллект-карта проекта" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#f3effa;strokeColor=#9981b9;fontColor=#20344b;fontFamily=Arial;fontSize=30;spacing=16;">
+          <mxGeometry x="60" y="20" width="1680" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="center" value="CancerDetector&#10;Просмотр КТ и поиск&#10;кандидатов в узелки" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#f3effa;strokeColor=#9981b9;fontColor=#20344b;fontFamily=Arial;fontSize=28;spacing=16;">
+          <mxGeometry x="690" y="430" width="420" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ui" value="Интерфейс&#10;&#10;PySide6 / Qt · исследования и срезы&#10;Карточки кандидатов&#10;Мониторинг и эксперименты" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#edf4ff;strokeColor=#668cc5;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="60" y="140" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="Обработка данных&#10;&#10;DICOM / MHD · NumPy&#10;Геометрия и HU · ресэмплинг&#10;Окно отображения" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#edf7f1;strokeColor=#6a9f85;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="60" y="410" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="ml" value="Машинное обучение&#10;&#10;PyTorch · Stage 1 / Stage 2&#10;Подготовка → кандидаты → NMS&#10;Обучение · FROC / CPM" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#fff6e7;strokeColor=#c3994b;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="60" y="680" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" value="Хранение&#10;&#10;LUNA16 · CSV · кэш объёмов&#10;Контрольные точки · JSON&#10;SQLite / MLflow" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#edf7f1;strokeColor=#6a9f85;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="1250" y="140" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="architecture" value="Архитектура и принципы&#10;&#10;Модульный монолит · слои&#10;SRP · DRY · публичные функции&#10;Сигналы / слоты · Worker" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#f3effa;strokeColor=#9981b9;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="1250" y="410" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="quality" value="Качество и ограничения&#10;&#10;QThread / QProcess · тесты&#10;RAM / VRAM · манифест · fold&#10;Исследовательский прототип" vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#fff6e7;strokeColor=#c3994b;fontColor=#20344b;fontFamily=Arial;fontSize=24;spacing=16;">
+          <mxGeometry x="1250" y="680" width="490" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="1" source="center" target="ui" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=0.16666666666666666;exitY=0.0;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="center" target="data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="center" target="ml" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=0.16666666666666666;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="center" target="storage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=0.8333333333333334;exitY=0.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="245" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="1" source="center" target="architecture" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="1" source="center" target="quality" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;strokeColor=#75869a;strokeWidth=2;endArrow=none;endFill=1;exitX=0.8333333333333334;exitY=1.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" value="Карта объединяет назначение, технологии, структуру и ограничения программного комплекса." vertex="1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=0;fillColor=#f4f6f8;strokeColor=#9aa9b8;fontColor=#20344b;fontFamily=Arial;fontSize=22;spacing=16;">
+          <mxGeometry x="60" y="950" width="1680" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

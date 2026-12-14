@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="476.25mm" height="291.042mm"
+ viewBox="0 0 1800 1100"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>01_architecture</title>
+<desc>Generated with Qt</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="#ffffff" fill-opacity="1" stroke="none" transform="matrix(1,0,0,1,0,0)"
+font-family="Sans Serif" font-size="12" font-weight="400" font-style="normal" 
+>
+<rect x="0" y="0" width="1800" height="1100"/>
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Sans Serif" font-size="12" font-weight="400" font-style="normal" 
+>
+<polyline fill="none" vector-effect="none" points="520,185 1280,185 " />
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="2" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Sans Serif" font-size="12" font-weight="400" font-style="normal" 
+>
+<polygon fill-rule="evenodd" vector-effect="none" points="1280,185 1269.04,189.893 1269.04,180.107 " />
+<polyline fill="none" vector-effect="none" points="220,290 220,460 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="220,460 215.107,449.043 224.893,449.043 " />
+<polyline fill="none" vector-effect="none" points="450,290 450,355 900,355 900,460 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="900,460 895.107,449.043 904.893,449.043 " />
+<polyline fill="none" vector-effect="none" points="1510,290 1510,460 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="1510,460 1505.11,449.043 1514.89,449.043 " />
+<polyline fill="none" vector-effect="none" points="670,540 520,540 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="520,540 530.957,535.107 530.957,544.893 " />
+<polyline fill="none" vector-effect="none" points="260,620 260,850 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="260,850 255.107,839.043 264.893,839.043 " />
+<polyline fill="none" vector-effect="none" points="770,620 770,745 700,745 700,850 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="700,850 695.107,839.043 704.893,839.043 " />
+<polyline fill="none" vector-effect="none" points="1030,620 1030,745 1090,745 1090,850 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="1090,850 1085.11,839.043 1094.89,839.043 " />
+<polyline fill="none" vector-effect="none" points="1380,620 1380,790 1220,790 1220,850 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="1220,850 1215.11,839.043 1224.89,839.043 " />
+<polyline fill="none" vector-effect="none" points="1600,620 1600,850 " />
+<polygon fill-rule="evenodd" vector-effect="none" points="1600,850 1595.11,839.043 1604.89,839.043 " />
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Sans Serif" font-size="12" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M60,32 C60,25.3726 65.3726,20 72,20 L1728,20 C1734.63,20 1740,25.3726 1740,32 L1740,68 C1740,74.6274 1734.63,80 1728,80 L72,80 C65.3726,80 60,74.6274 60,68 L60,32 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="517.375" y="60.4063" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >CancerDetector · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="753.984" y="60.4063" font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+ >архитектура программного комплекса</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="30" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M60,152 C60,145.373 65.3726,140 72,140 L508,140 C514.627,140 520,145.373 520,152 L520,278 C520,284.627 514.627,290 508,290 L72,290 C65.3726,290 60,284.627 60,278 L60,152 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="125.297" y="183.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >Графический интерфейс · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="409.969" y="183.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >app/</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="84.2031" y="209.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >PySide6 · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="190.219" y="209.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >исследования · просмотр КТ</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="123.875" y="235.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >Запуск анализа и отображение</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="228.375" y="261.969" font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+ >кандидатов</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="23" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1280,152 C1280,145.373 1285.37,140 1292,140 L1728,140 C1734.63,140 1740,145.373 1740,152 L1740,278 C1740,284.627 1734.63,290 1728,290 L1292,290 C1285.37,290 1280,284.627 1280,278 L1280,152 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1347.41" y="196.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Управление экспериментами</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1386.72" y="223.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >ml/cli.py · python -m ml</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1325.48" y="250.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Запуск из консоли или через </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1651.88" y="250.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >GUI</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M60,472 C60,465.373 65.3726,460 72,460 L508,460 C514.627,460 520,465.373 520,472 L520,608 C520,614.627 514.627,620 508,620 L72,620 C65.3726,620 60,614.627 60,608 L60,472 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="191.703" y="521.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Данные КТ · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="334.969" y="521.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >core/</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="113.375" y="548.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Чтение </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="200.078" y="548.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >DICOM / MHD · LUNA16</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="119.531" y="575.313" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Геометрия · окно · ресэмплинг</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M670,472 C670,465.373 675.373,460 682,460 L1118,460 C1124.63,460 1130,465.373 1130,472 L1130,608 C1130,614.627 1124.63,620 1118,620 L682,620 C675.373,620 670,614.627 670,608 L670,472 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="758.297" y="507.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Двухэтапный анализ · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1009.72" y="507.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >ml/</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="701.531" y="534.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Подготовка → </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="865.125" y="534.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Stage 1 → Stage 2 →</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="873.344" y="561.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >NMS</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="743.516" y="588.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Результат: список </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="947.094" y="588.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Candidate</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1280,472 C1280,465.373 1285.37,460 1292,460 L1728,460 C1734.63,460 1740,465.373 1740,472 L1740,608 C1740,614.627 1734.63,620 1728,620 L1292,620 C1285.37,620 1280,614.627 1280,608 L1280,472 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1376.27" y="507.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Обучение и оценка · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1611.77" y="507.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >ml/</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1298.08" y="534.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Контрольные точки · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1534.02" y="534.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >fold · FROC/CPM</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1346.33" y="561.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >История метрик и параметры</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1461.03" y="588.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >запусков</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M60,862 C60,855.373 65.3726,850 72,850 L448,850 C454.627,850 460,855.373 460,862 L460,958 C460,964.627 454.627,970 448,970 L72,970 C65.3726,970 60,964.627 60,958 L60,862 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="122.328" y="904.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Исходные исследования</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="116.672" y="931.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >data/raw/ · annotations.csv</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M500,862 C500,855.373 505.373,850 512,850 L888,850 C894.627,850 900,855.373 900,862 L900,958 C900,964.627 894.627,970 888,970 L512,970 C505.373,970 500,964.627 500,958 L500,862 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="613.172" y="904.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Кэш подготовки</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="637.984" y="931.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >data/cache/</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M940,862 C940,855.373 945.373,850 952,850 L1328,850 C1334.63,850 1340,855.373 1340,862 L1340,958 C1340,964.627 1334.63,970 1328,970 L952,970 C945.373,970 940,964.627 940,958 L940,862 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1053.95" y="904.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Веса и метрики</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="980.031" y="931.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >data/checkpoints/ · .pt · JSON</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M1380,862 C1380,855.373 1385.37,850 1392,850 L1768,850 C1774.63,850 1780,855.373 1780,862 L1780,958 C1780,964.627 1774.63,970 1768,970 L1392,970 C1385.37,970 1380,964.627 1380,958 L1380,862 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1466.64" y="904.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >Учёт экспериментов</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1427.77" y="931.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >MLflow · SQLite · </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1619.67" y="931.813" font-family="Arial" font-size="24" font-weight="400" font-style="normal" 
+ >манифест</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="774.656" y="166.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >QProcess: </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="873.5" y="166.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >запуск обучения</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="291.656" y="422.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Чтение и просмотр</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="652.406" y="332.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >QThread: </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="742.344" y="332.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >анализ</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1545.03" y="376.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Команды и параметры</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="544.203" y="517.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Данные КТ</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="312.703" y="742.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Чтение файлов</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="562" y="702.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Чтение / запись</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1090.08" y="702.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Загрузка весов</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1191" y="757.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Сохранение</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1455.11" y="708.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >Метрики /</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1457.94" y="731.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >контроль</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1465.39" y="754.922" font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+ >данных</text>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="20" font-weight="400" font-style="normal" 
+>
+<path vector-effect="none" fill-rule="evenodd" d="M60,1017 C60,1010.37 65.3726,1005 72,1005 L1728,1005 C1734.63,1005 1740,1010.37 1740,1017 L1740,1063 C1740,1069.63 1734.63,1075 1728,1075 L72,1075 C65.3726,1075 60,1069.63 60,1063 L60,1017 Z "/>
+</g>
+
+<g fill="#ffffff" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="618.656" y="1035.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >Одна рабочая станция · локальные файлы и вычисления</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="369.938" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >Основные связи показаны стрелками. </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="747.406" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >core/ </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="799.891" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >пока содержит </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="948.813" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >Qt-</text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="977.953" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >зависимости. Сквозной анализ: </text>
+<text fill="#000000" fill-opacity="1" stroke="none" xml:space="preserve" x="1291.27" y="1059.28" font-family="Arial" font-size="21" font-weight="400" font-style="normal" 
+ >MHD/LUNA16.</text>
+</g>
+</g>
+</svg>

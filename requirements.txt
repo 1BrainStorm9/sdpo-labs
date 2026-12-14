@@ -1,0 +1,22 @@
+jupyterlab
+pandas<3
+numpy<2.4
+matplotlib<3.11
+seaborn
+scikit-learn
+pytest
+
+# ЛР 3
+ydata-profiling==4.18.4
+sweetviz==2.3.3
+autoviz==0.1.905
+scrubadub==2.0.1
+arrow
+ftfy
+klib==1.4.1
+datacleaner==0.1.5
+great-expectations==1.24.1
+
+# ЛР 5
+findspark
+pyspark==3.5.3
