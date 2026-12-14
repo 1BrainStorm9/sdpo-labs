@@ -1,4 +1,4 @@
-"""Entry point: prints to the console, then repeats the same run into output.txt."""
+"""Сначала смотрю результат в консоли, затем записываю тот же вывод в output.txt."""
 
 from __future__ import annotations
 

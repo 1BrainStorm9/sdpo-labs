@@ -1,4 +1,4 @@
-"""Abstract Factory: every plant produces a consistent family (sedan + SUV) of its own brand."""
+"""У каждого завода своя марка. Через одну фабрику я получаю седан и внедорожник этой марки."""
 
 from __future__ import annotations
 
@@ -69,5 +69,5 @@ FACTORIES: dict[str, type[CarFactory]] = {
 
 
 def order_cars(factory: CarFactory) -> list[Car]:
-    """Client code works with the abstract factory only and never names a concrete brand."""
+    """Получаю седан и внедорожник через общий интерфейс фабрики."""
     return [factory.create_sedan(), factory.create_suv()]

@@ -1,3 +1,5 @@
+"""Проверяю, что каждый завод выпускает седан и внедорожник своей марки."""
+
 import pytest
 from factory import FACTORIES, CarFactory, Sedan, Suv, order_cars
 

@@ -1,4 +1,4 @@
-"""Console run of the mediator example; prints what each widget did."""
+"""Запускаю пример с посредником и вывожу действия каждого компонента."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ from mediator import CandidatePanel, DetectionRunner, SliceViewer, StudyList, Vi
 
 
 def fake_detector(series_uid: str) -> list[tuple[float, float, float]]:
-    # Fixed output: the demo shows the interaction, not the detector quality.
+    # Для примера возвращаю две заранее заданные точки.
     return [(10.0, 20.0, 45.0), (-5.0, 12.5, 80.0)]
 
 

@@ -1,3 +1,5 @@
+"""Проверяю, как посредник передаёт события между компонентами просмотра КТ."""
+
 from mediator import CandidatePanel, DetectionRunner, SliceViewer, StudyList, ViewerMediator
 
 

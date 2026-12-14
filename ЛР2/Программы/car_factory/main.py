@@ -1,3 +1,5 @@
+"""Запускаю пример и вывожу, какие машины выпускает каждый завод."""
+
 from __future__ import annotations
 
 from factory import FACTORIES, order_cars

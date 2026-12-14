@@ -1,8 +1,10 @@
+"""В модели хранится список товаров и выполняется поиск по названию."""
+
 from __future__ import annotations
 
 
 class Model:
-    """Base model: subclasses provide the items and the item type."""
+    """Задаёт методы для списка элементов, поиска и получения названия категории."""
 
     def __iter__(self):
         raise NotImplementedError

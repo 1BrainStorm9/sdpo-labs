@@ -1,3 +1,5 @@
+"""Контроллер берёт данные из модели и передаёт их представлению."""
+
 from __future__ import annotations
 
 from model import ItemNotFound

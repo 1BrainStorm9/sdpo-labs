@@ -1,4 +1,4 @@
-"""Tkinter view for the same model and controller: only the View is replaced."""
+"""Здесь я сделал окно на Tkinter для тех же модели и контроллера."""
 
 from __future__ import annotations
 

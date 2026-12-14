@@ -1,9 +1,7 @@
-"""Mediator pattern applied to the CancerDetector viewer window.
+"""В этом примере я связал компоненты просмотра КТ через посредника.
 
-The GUI of the thesis project has several widgets that must react to each other
-(study list, slice viewer, candidate panel, detection runner). Without a mediator
-each widget would hold references to all the others; with it every widget knows
-only the mediator, and the coordination rules live in one place.
+Список исследований, просмотр срезов, панель кандидатов и запуск поиска
+передают события посреднику. Он решает, какой компонент нужно обновить.
 """
 
 from __future__ import annotations
@@ -77,7 +75,7 @@ class CandidatePanel(Component):
 
 
 class DetectionRunner(Component):
-    """Stand-in for the background worker: the detector itself is injected."""
+    """Для примера передаю функцию поиска извне, чтобы можно было подставить тестовую."""
 
     def __init__(self, detector, mediator: Mediator | None = None) -> None:
         super().__init__(mediator)
@@ -89,7 +87,7 @@ class DetectionRunner(Component):
 
 
 class ViewerMediator(Mediator):
-    """Coordinates the four widgets; the widgets never call each other."""
+    """Передаёт события между четырьмя компонентами просмотра КТ."""
 
     def __init__(
         self,

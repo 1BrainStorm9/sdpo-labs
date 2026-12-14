@@ -1,3 +1,5 @@
+"""Консольное представление выводит список товаров и сообщения о поиске."""
+
 from __future__ import annotations
 
 import sys
@@ -5,7 +7,7 @@ from typing import TextIO
 
 
 class ConsoleView:
-    """Text view; the output stream is injectable, so the same view prints to a file."""
+    """Вывожу текст в переданный поток. Так один и тот же вывод можно отправить в консоль или в файл."""
 
     def __init__(self, out: TextIO | None = None) -> None:
         self.out = out or sys.stdout
